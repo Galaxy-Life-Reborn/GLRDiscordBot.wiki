@@ -1,4 +1,3 @@
-# Galaxy Life Reborn Discord Bot Wiki
 Welcome to the official GLR Discord Bot Wiki!
 Currently, this bot provides a bunch of cool commands, such as in-game statistics pulling of users, alliance lookups, leaderboards and much more!
 
@@ -15,7 +14,7 @@ Last link only has the required permissions for sending basic messages, for simp
 ### [Necessary Perms Invite Link](https://discord.com/oauth2/authorize?client_id=696342679012900894&permissions=268552272&scope=bot)
 ### [Minimal Perms Invite Link](https://discord.com/oauth2/authorize?client_id=696342679012900894&permissions=378944&scope=bot)
 
-## Our commands
+## [Our commands](https://github.com/Galaxy-Life-Reborn/GLRDiscordBot/wiki/Commands)
 
 We have a bunch of commands to go over, all of them which [are listed here](https://github.com/Galaxy-Life-Reborn/GLRDiscordBot/wiki/Commands).  
 You can also get info on any command in Discord, by executing `!help <command>`.
