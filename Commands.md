@@ -1,4 +1,3 @@
-# Our Commands
 In here you'll find all of our commands (that is if I dont forget to update it).  
 Before I start listing them, here is some general information about the command systems of bots.
 
