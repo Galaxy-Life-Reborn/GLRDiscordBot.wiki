@@ -6,9 +6,9 @@ If you have coding experience, you are always welcome to make a PR on any of our
 
 ## Inviting the bot
 
-Below are three invites, first one with all permissions, which is heavily recommended, unless you're a discors savvy.  
-Second one has all perms necessary for all of its features, so you never have to add anything (channel overwrites can fuck it up though).  
-Last link only has the required permissions for sending basic messages, for simple interaction with the bot.
+Below are three invites, first one with all permissions, which is heavily recommended, unless you're a discord savvy.  
+Second one has all the perms necessary for all of its features, so you never have to add anything (channel overwrites can fuck it up though).  
+Last link only has the required permissions for sending basic messages, for simple interactions with the bot.
 
 ### [All Perms Invite Link (RECOMMENDED)](https://discordapp.com/api/oauth2/authorize?client_id=696342679012900894&permissions=8&scope=bot)
 ### [Necessary Perms Invite Link](https://discord.com/oauth2/authorize?client_id=696342679012900894&permissions=268552272&scope=bot)
