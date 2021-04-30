@@ -17,4 +17,4 @@ And now you can add channels to the whitelist by executing:
 `!command channels add MyChannel profile`
 
 You can easily do this for all related commands (profile/stats/leaderboard/compare/alliance) by using `glr` instead of `profile`  
-**If the voice channel has a space in the name make sure to use the id of the voice channel**
+**If the text channel has a space in the name make sure to use the id of the voice channel**
