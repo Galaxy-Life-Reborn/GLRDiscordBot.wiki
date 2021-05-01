@@ -26,17 +26,17 @@ Lists all the possible counter types that can be used with `!counter create <typ
 ## !counter setup
 Sets up one counter of each type, you can simply delete voice channels of counters you dont want.
 
-## !counter create <type>
+## !counter create \<type\>
 Creates a new voice channel with the specified counter type. Run `!counter list` for a list.
 This will also automatically lock the voice channel for anyone withour admin perms (so no can actually join it to call).
 
-## !counter add <channel> <type>
+## !counter add \<channel\> \<type\>
 Adds a counter to an already existing voice channel. Run `!counter list` for a list.
 
-## !counter remove <type>
+## !counter remove \<type\>
 Removes an existing counter by its type.
 
-## !counter remove <channel>
+## !counter remove \<channel\>
 Removes an existing counter by the voice channel it is attached to.
 
 ## !counter reset
