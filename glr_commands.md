@@ -16,13 +16,13 @@ Shows the current status of the flash servers.
 Shows the leaderboard with the given type.  
 Currently all available types are `levels` and `chips`. If none is provided, `levels` is shown.
 
-## !alliance <name>
+## !alliance \<name\>
 Will look up an in-game alliance by its name, and display information about it.  
 
-## !members <name>
+## !members \<name\>
 Will show a list of all the members in that alliance.  
 
-## !compare <user1> [user2]
+## !compare \<user1\> [user2]
 Will compare two users their in-game level and experience, and show how much exp is needed to catch up.  
 *If no user is provided, the username of the person who executed the command will be taken as comparison.*  
 
